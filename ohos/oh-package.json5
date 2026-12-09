@@ -7,6 +7,6 @@
   "license": "MIT",
   "dependencies": {
     "@ohos/flutter_ohos": "file:./har/flutter.har",
-    "@leoan/ohos-nfc-core": "file:../packages/ohos_nfc_core"
+    "ohos_nfc_core": "file:../packages/ohos_nfc_core"
   }
 }

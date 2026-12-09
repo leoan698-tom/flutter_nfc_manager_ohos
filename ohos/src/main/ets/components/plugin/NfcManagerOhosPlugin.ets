@@ -14,7 +14,7 @@ import {
   NdefRecordPayload,
   NfcCoreSession,
   TagSnapshot
-} from '@leoan/ohos-nfc-core';
+} from 'ohos_nfc_core';
 
 const CHANNEL_NAME = 'dev.flutter.plugins.nfc_manager/ohos';
 

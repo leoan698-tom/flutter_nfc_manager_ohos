@@ -9,7 +9,7 @@
 ## 为什么需要这个项目？
 
 1. **解决 `pub.dev` 原生缺失**：上游 `nfc_manager`（月下载 13.1 万+）在 HarmonyOS NEXT 上调用会直接抛出 `UnsupportedError: ohos is not supported` 或 `MissingPluginException`。
-2. **解决 `ohpm.openharmony.cn` 依赖 `@ohos/flutter_ohos` HTTP 404 问题**：`ohpm` 中心仓并未托管 `@ohos/flutter_ohos`，因此纯核心能力抽离为独立 HAR 包 `@leoan/ohos-nfc-core`（零 Flutter 引擎依赖），同时供纯 ArkTS 原生应用与 Flutter 插件共同复用。
+2. **解决 `ohpm.openharmony.cn` 依赖 `@ohos/flutter_ohos` HTTP 404 问题**：`ohpm` 中心仓并未托管 `@ohos/flutter_ohos`，因此纯核心能力抽离为独立 HAR 包 `ohos_nfc_core`（零 Flutter 引擎依赖），同时供纯 ArkTS 原生应用与 Flutter 插件共同复用。
 3. **解决 API 12+ 前台读卡生命周期坑**：内置 `UIAbility` 前后台生命周期监听，切后台自动释放 `tag.off('readerMode')`、回前台自动重武装，彻底规避 `3100202`（非前台 Ability 注册读卡模式）与 `3100201` 句柄失效问题。
 
 ## 协议与能力矩阵
@@ -41,7 +41,7 @@ dependency_overrides:
 ### 2. 纯 ArkTS / 鸿蒙原生项目直接引用核心 HAR
 
 ```bash
-ohpm install @leoan/ohos-nfc-core
+ohpm install ohos_nfc_core
 ```
 
 ### 3. 必需权限配置（`ohos/entry/src/main/module.json5`）

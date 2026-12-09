@@ -9,7 +9,7 @@ const repoRoot = path.resolve(__dirname, '..');
 
 test('OHPM HAR audit gate passes with zero @ohos/flutter_ohos dependency', () => {
   const pkg = auditOhpmHarPackage(repoRoot, 'ohos_nfc_core', 'NfcManagerOhosPlugin');
-  assert.equal(pkg.name, '@leoan/ohos-nfc-core');
+  assert.equal(pkg.name, 'ohos_nfc_core');
 });
 
 test('NdefCodec encodes unsigned APDU bytes without signed overflow', () => {

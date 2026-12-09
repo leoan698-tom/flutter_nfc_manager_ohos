@@ -1,11 +1,11 @@
-# @leoan/ohos-nfc-core
+# ohos_nfc_core
 
 Pure ArkTS HarmonyOS NEXT (`@kit.ConnectivityKit`) NFC foreground `readerMode` core library. Zero Flutter engine dependency so it can be published cleanly to `ohpm.openharmony.cn` and reused in pure ArkTS apps or Flutter plugins.
 
 ## Installation
 
 ```bash
-ohpm install @leoan/ohos-nfc-core
+ohpm install ohos_nfc_core
 ```
 
 ## Required `module.json5`
@@ -40,7 +40,7 @@ ohpm install @leoan/ohos-nfc-core
 ## Usage
 
 ```ts
-import { NfcCoreSession } from '@leoan/ohos-nfc-core';
+import { NfcCoreSession } from 'ohos_nfc_core';
 
 const session = new NfcCoreSession();
 const state = session.checkAvailability(); // 'enabled' | 'disabled' | 'unsupported'
