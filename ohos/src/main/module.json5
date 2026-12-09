@@ -1,0 +1,12 @@
+{
+  "module": {
+    "name": "nfc_manager",
+    "type": "har",
+    "deviceTypes": [
+      "default",
+      "tablet",
+      "2in1",
+      "wearable"
+    ]
+  }
+}

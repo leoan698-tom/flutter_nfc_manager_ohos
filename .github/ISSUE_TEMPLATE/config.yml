@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 企业级鸿蒙 NEXT 迁移与硬件外设定制需求登记
+    url: https://github.com/leoan698-tom/flutter_nfc_manager_ohos/issues/new?template=enterprise_customization.yml
+    about: 针对金融 POS、门禁闸机、医疗终端、证件读取等 APDU/Mifare/自定义指令定制需求，请提交此表单。

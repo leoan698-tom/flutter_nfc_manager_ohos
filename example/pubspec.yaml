@@ -1,0 +1,15 @@
+name: nfc_manager_ohos_example
+description: Example Flutter app demonstrating NFC tag reading and APDU transceive on OpenHarmony.
+publish_to: none
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  nfc_manager:
+    path: ../
+
+flutter:
+  uses-material-design: true

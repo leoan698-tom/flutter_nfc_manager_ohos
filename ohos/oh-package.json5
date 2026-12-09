@@ -1,0 +1,12 @@
+{
+  "name": "nfc_manager",
+  "version": "4.4.0",
+  "description": "OpenHarmony bridge for Flutter nfc_manager plugin delegating to @leoan/ohos-nfc-core.",
+  "main": "Index.ets",
+  "author": "leoan698-tom",
+  "license": "MIT",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "@leoan/ohos-nfc-core": "file:../packages/ohos_nfc_core"
+  }
+}

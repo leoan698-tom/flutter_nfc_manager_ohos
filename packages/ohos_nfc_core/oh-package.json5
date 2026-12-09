@@ -1,0 +1,19 @@
+{
+  "name": "@leoan/ohos-nfc-core",
+  "version": "1.0.0",
+  "description": "Pure ArkTS HarmonyOS NEXT NFC foreground readerMode core library supporting NDEF, IsoDep (APDU), NfcA/B/F/V, MifareClassic, and MifareUltralight without Flutter engine dependency.",
+  "main": "Index.ets",
+  "author": "leoan698-tom",
+  "license": "MIT",
+  "keywords": [
+    "openharmony",
+    "harmonyos",
+    "nfc",
+    "ndef",
+    "isodep",
+    "apdu",
+    "mifare"
+  ],
+  "repository": "https://github.com/leoan698-tom/flutter_nfc_manager_ohos",
+  "dependencies": {}
+}

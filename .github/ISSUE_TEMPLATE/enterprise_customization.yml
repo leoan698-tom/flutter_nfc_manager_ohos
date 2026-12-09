@@ -1,0 +1,38 @@
+name: 企业定制合作 / 专项适配咨询
+description: 提交鸿蒙 NEXT (HarmonyOS NEXT) NFC / 硬件外设插件定制、疑难报错排查或商业技术支持需求
+title: "[Enterprise] "
+labels: ["enterprise-support", "customization"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请填写以下项目背景信息，以便快速评估适配工作量与硬件联调方案。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 业务场景与目标能力
+      description: 例如：金融 IC 卡 IsoDep APDU 交互、门禁 Mifare Classic 扇区认证、身份证/证件读取、纯 ArkTS HAR 封装等
+      placeholder: 请描述您的业务场景及当前卡点（可附带报错日志）
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 目标设备与 OpenHarmony / Flutter 版本
+      placeholder: 例如：Huawei Mate 70 / HarmonyOS NEXT API 12+ / Flutter 3.22 或 3.27
+    validations:
+      required: true
+  - type: input
+    id: timeline
+    attributes:
+      label: 期望交付周期
+      placeholder: 例如：2 周内完成联调上线
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 企业回联方式（邮箱 / 钉钉 / 企业微信或备注方式）
+      placeholder: 请填写方便联系的工作邮箱或沟通方式（不公开敏感信息可先留工作邮箱）
+    validations:
+      required: true

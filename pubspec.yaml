@@ -1,0 +1,25 @@
+name: nfc_manager
+description: A Flutter plugin providing access to NFC features on Android, iOS, and OpenHarmony (HarmonyOS NEXT).
+version: 4.4.0+ohos.1
+repository: https://github.com/leoan698-tom/flutter_nfc_manager_ohos
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.11.0
+  ndef_record: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      ohos:
+        pluginClass: NfcManagerOhosPlugin

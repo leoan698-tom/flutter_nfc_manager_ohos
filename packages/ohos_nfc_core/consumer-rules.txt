@@ -1,0 +1,5 @@
+# Consumer ProGuard / ArkGuard rules for @leoan/ohos-nfc-core
+-keep
+./src/main/ets/NfcCoreSession.ets
+./src/main/ets/codec/NdefCodec.ets
+./src/main/ets/error/NfcErrorMapper.ets
